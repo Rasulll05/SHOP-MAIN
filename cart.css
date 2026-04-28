@@ -1,0 +1,112 @@
+.cart-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.cart-elements {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    background: hsl(310, 100%, 99%);
+    border-radius: 2rem;
+}
+
+.cart-el {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+    border-radius: 2rem;
+    width: 100%;
+    transition: transform .15s ease, box-shadow .15s ease;
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(0,0,0, .5);
+    }
+}
+
+.cart-el-top {
+    display: flex;
+    gap: 2rem;
+    height: 300px;
+}
+
+.cart-el-top img {
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    border-radius: 2rem;
+}
+
+.cart-el-btns {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cart-el-delete {
+    padding: 1rem 1.62rem;
+    border: 2px solid hsl(0, 100%, 40%);
+    color: hsl(0, 100%, 40%);
+    border-radius: 10rem;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color .15s ease-out, color .15s ease-out;
+    &:hover {
+        background-color: hsl(0, 100%, 40%);
+        color: hsl(0, 100%, 100%);
+    }
+    &:active {
+        background-color: hsl(0, 100%, 33%);
+        color: hsl(0, 100%, 100%);
+    }
+}
+
+.cart-el-buy {
+    padding: 1rem 1.62rem;
+    border: none;
+    background-color: hsl(120, 100%, 35%);
+    color: hsl(120, 100%, 100%);
+    border-radius: 10rem;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color .15s ease-out;
+    &:hover {background-color: hsl(120, 100%, 40%);}
+    &:active {background-color: hsl(120, 100%, 30%);}
+}
+
+.summary {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 300px;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.summary-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.summary-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.summary-price {font-weight: bold;font-size: 1.5rem;}
+.summary-prod {font-size: 1.1rem;}
+
+.summary-buy {
+    padding: 1rem 1.62rem;
+    border: none;
+    background-color: hsl(120, 100%, 35%);
+    color: hsl(120, 100%, 100%);
+    border-radius: 10rem;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color .15s ease-out;
+    &:hover {background-color: hsl(120, 100%, 40%);}
+    &:active {background-color: hsl(120, 100%, 30%);}
+}
